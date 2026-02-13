@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMINANCE</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>LUMINANCE</h1>
+      <p>Premium Image Brightness Analysis</p>
+    </header>
+
+    <div class="card">
+      <div id="dropArea" class="drop-area">
+        <input type="file" id="fileInput" accept="image/*">
+        <div class="upload-icon">⬆</div>
+        <p>Drag & drop an image or <span class="browse-text">browse</span></p>
+      </div>
+
+      <div id="previewContainer" class="preview-container hidden">
+        <img id="previewImage" class="preview-image" alt="Uploaded image preview">
+      </div>
+
+      <div id="resultContainer" class="result-container hidden">
+        <div id="resultEmoji" class="result-emoji"></div>
+        <p id="resultText" class="result-text"></p>
+      </div>
+
+      <button id="resetButton" class="btn reset-btn hidden">Clear</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
